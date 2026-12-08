@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Bella Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-nav-wrap">
+      <a href="index.html" class="site-brand">
+        <img src="images/bella-logo.png" alt="Bella Logo" class="site-brand-logo" />
+        <div class="site-brand-text">
+          <strong>Bella</strong>
+          <small>Creative Studio</small>
+        </div>
+      </a>
+
+      <ul class="site-nav-list" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="design.html">Design</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <button id="mobile-menu-btn" class="site-menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <span class="page-eyebrow">PORTFOLIO WORK</span>
+      <h1 class="page-heading">Featured <span class="grad">Software & Web Projects</span></h1>
+      <p class="page-sub">
+        A selection of my academic Computer Science systems and web development builds. Use the filter buttons below to sort by focus area.
+      </p>
+
+      <div class="proj-filters">
+        <button class="proj-filter-btn active" data-filter="all">All Projects</button>
+        <button class="proj-filter-btn" data-filter="database">Database Systems</button>
+        <button class="proj-filter-btn" data-filter="oop">OOP & Java</button>
+      </div>
+
+      <div class="proj-grid">
+        <div class="card-box" data-category="database">
+          <div class="proj-thumb">
+            <img src="images/project-table.jpg" alt="WSU Course Scheduling and Timetable System" />
+          </div>
+          <h3>WSU Course Scheduling and Timetable System</h3>
+          <p>
+            Designed as a fundamental database project for Wolaita Sodo University to organize courses,
+            instructors, classrooms and conflict-free weekly schedules using normalized relational tables
+            and structured SQL queries in MySQL.
+          </p>
+          <div class="pill-list">
+            <span class="pill-item">Fundamental Database</span>
+            <span class="pill-item">MySQL</span>
+          </div>
+        </div>
+
+        <div class="card-box" data-category="oop">
+          <div class="proj-thumb">
+            <img src="images/project-employee.png" alt="Employee Management System" />
+          </div>
+          <h3>EMPLOYEE_MANAGEMENT_SYSYTEM</h3>
+          <p>
+            Built using object-oriented programming (OOP) principles—encapsulation, inheritance and modular classes—to
+            manage employee profiles, roles, departments and administrative records cleanly in Java.
+          </p>
+          <div class="pill-list">
+            <span class="pill-item">Object Oriented Programming</span>
+            <span class="pill-item">Java</span>
+          </div>
+        </div>
+
+        
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Belete Betiso (Bella) • Editor & Developer • Yirgalem, Ethiopia • +251902293731</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

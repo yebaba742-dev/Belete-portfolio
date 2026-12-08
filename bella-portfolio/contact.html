@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Bella Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-nav-wrap">
+      <a href="index.html" class="site-brand">
+        <img src="images/bella-logo.png" alt="Bella Logo" class="site-brand-logo" />
+        <div class="site-brand-text">
+          <strong>Bella</strong>
+          <small>Creative Studio</small>
+        </div>
+      </a>
+
+      <ul class="site-nav-list" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="design.html">Design</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+
+      <button id="mobile-menu-btn" class="site-menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="card-box">
+          <div class="card-icon-row">
+            <img src="images/belete.jpg" alt="Belete Betiso" class="card-icon-img" />
+            <div>
+              <span class="page-eyebrow" style="margin-bottom: 0.1rem;">GET IN TOUCH</span>
+              <h1 class="page-heading" style="font-size: 1.55rem; margin-bottom: 0;">Let's create something <span class="grad">memorable together.</span></h1>
+            </div>
+          </div>
+          <p class="page-sub" style="margin-bottom: 1.1rem;">
+            Whether you need video editing, graphic branding or a web and software developer, send a message or connect directly via Phone, Gmail or Telegram.
+          </p>
+
+          <a href="tel:+251902293731" class="contact-item">
+            <div>
+              <small>Phone / WhatsApp</small>
+              <strong>+251902293731</strong>
+            </div>
+            <span>Call ↗</span>
+          </a>
+
+          <a href="mailto:beletebetiso95@gmail.com" class="contact-item">
+            <div>
+              <small>Gmail</small>
+              <strong>beletebetiso95@gmail.com</strong>
+            </div>
+            <span>Email ↗</span>
+          </a>
+
+          <a href="https://t.me/Bella2_cs" target="_blank" rel="noopener" class="contact-item">
+            <div>
+              <small>Telegram</small>
+              <strong>@Bella2_cs</strong>
+            </div>
+            <span>Message ↗</span>
+          </a>
+
+          <div style="margin-top: 1rem;">
+            <span class="page-eyebrow">SOCIAL PROFILES</span>
+            <div class="contact-socials">
+              <a href="https://github.com/yebaba742-dev" target="_blank" rel="noopener" class="contact-social-link">GitHub</a>
+              <a href="https://t.me/Bella2_cs" target="_blank" rel="noopener" class="contact-social-link">Telegram</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-box">
+          <div class="card-icon-row">
+            <img src="images/icon-send-message.jpg" alt="Send a Message" class="card-icon-img" />
+            <h3>Send a Message or Book a Service</h3>
+          </div>
+          <form id="contact-form" novalidate>
+            <div class="contact-field">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" />
+              <div id="name-error" class="contact-error"></div>
+            </div>
+
+            <div class="contact-field">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+              <div id="email-error" class="contact-error"></div>
+            </div>
+
+            <div class="contact-field">
+              <label for="topic">Services</label>
+              <select id="topic" name="topic">
+                <option value="Video Editing & Motion Graphics">Video Editing & Motion Graphics</option>
+                <option value="Frontend Web Development">Frontend Web Development</option>
+                <option value="Graphic Design & Branding">Graphic Design & Branding</option>
+                <option value="Java / Database Project">Java / Database Project</option>
+              </select>
+            </div>
+
+            <div class="contact-field">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..."></textarea>
+              <div id="message-error" class="contact-error"></div>
+            </div>
+
+            <button type="submit" class="contact-submit">Send Message to Bella →</button>
+            <div id="form-success" class="contact-success" style="display: none;"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Belete Betiso (Bella) • Editor & Developer • Yirgalem, Ethiopia • +251902293731</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
